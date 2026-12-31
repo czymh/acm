@@ -55,6 +55,7 @@ dark-matter = [ # Dependencies for dark matter backends
     "abacusutils",  # abacusnbody
 ]
 lensing = [
+    "Corrfunc @ git+https://github.com/cosmodesi/Corrfunc@desi",  # DDrppi with npibins
     "asdf",
     "treecorr",
 ]
